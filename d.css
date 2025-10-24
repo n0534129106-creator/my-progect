@@ -1,0 +1,26 @@
+div{
+    background-color: rgb(253, 255, 255);
+    width: 50%;
+    border-color: black;
+    border: 200px;
+    margin: 7%;
+    display: flex;
+    flex-wrap: wrap;
+}
+body{
+    height: 100vh;
+}
+section{
+    background-color: blueviolet;
+    height: 80vh;
+    width: 90%;
+    display: flex;
+}
+img{
+    height: 10vh;
+    width: auto;
+    margin: 5%;
+}
+h3{
+    text-align: center;
+}
